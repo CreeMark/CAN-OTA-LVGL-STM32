@@ -17,7 +17,6 @@
 # ---- 生成的二进制文件目录 ----
 GEN_BIn_FILE/
 NONE_CAN_TOAPP/
-Updata_APP/
 
 # ---- Keil MDK-ARM 编译输出 ----
 *.axf
