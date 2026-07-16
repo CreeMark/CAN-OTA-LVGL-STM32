@@ -1,0 +1,90 @@
+# ============================================
+# OTA-LVGL 项目 .gitignore
+# ============================================
+
+# ---- 压缩包 ----
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.bz2
+
+# ---- Markdown 文件（保留 README.md） ----
+*.md
+!README.md
+
+# ---- 生成的二进制文件目录 ----
+GEN_BIn_FILE/
+NONE_CAN_TOAPP/
+Updata_APP/
+
+# ---- Keil MDK-ARM 编译输出 ----
+*.axf
+*.bin
+*.hex
+*.elf
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.map
+*.htm
+*.build_log.htm
+*.dep
+*.sct
+*.scf
+*.iex
+*.i
+*.lst
+
+# ---- Keil 工程临时文件 ----
+*.uvguix.*
+*.uvgui.*
+*.uvoptx
+*.uvopt
+JLinkLog.txt
+JLinkSettings.ini
+*.SCR
+*.crf
+*.lnp
+*.plg
+
+# ---- MDK-ARM 输出目录 ----
+*/MDK-ARM/Debug/
+*/MDK-ARM/Release/
+*/MDK-ARM/Listings/
+*/MDK-ARM/Objects/
+*/MDK-ARM/RTE/
+*/MDK-ARM/Flash/
+DebugConfig/
+FlashConfig/
+
+# ---- STM32CubeMX 生成的备份 ----
+*.bak
+Backup/
+*.ioc.bak
+
+# ---- 编辑器/IDE 临时文件 ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ---- Python 相关 ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# ---- 日志文件 ----
+*.log
+*.txt
+!requirements.txt
